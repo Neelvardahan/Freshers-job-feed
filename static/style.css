@@ -1,0 +1,389 @@
+
+/* 1. Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Overall page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f4ff;
+    color: #29243a;
+    line-height: 1.6;
+}
+
+/* 3. Hero section */
+.hero {
+    background: linear-gradient(135deg, #6a11cb, #c337a3);
+    color: white;
+    text-align: center;
+    padding: 70px 20px 100px;
+}
+
+/* 4. Hero content */
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* 5. Small tagline */
+.hero-label {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+/* 6. Main heading */
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+/* 7. Description */
+.hero-description {
+    font-size: 17px;
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+/* Basic page settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main webpage */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Main content area */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+/* Search input fields */
+#searchInput,
+#cityInput {
+    padding: 12px;
+    width: 250px;
+    font-size: 16px;
+    border-radius: 6px;
+}
+
+/* Search button */
+#searchButton {
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Individual job card */
+.job-card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Job title */
+.job-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* Job details */
+.job-card p {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+/* Apply link */
+.job-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Responsive layout for phones and tablets */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    #searchInput,
+    #cityInput {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    #searchButton {
+        width: 100%;
+    }
+
+    .job-card {
+        margin-bottom: 15px;
+    }
+}
+
+/* Responsive design for mobile devices */
+@media (max-width: 768px) {
+
+    main {
+        width: 95%;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    #searchInput,
+    #cityInput {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    #searchButton {
+        width: 100%;
+    }
+
+    .job-card {
+        padding: 15px;
+    }
+
+    .job-card h3 {
+        font-size: 19px;
+    }
+}
+
+/* Main content container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: -45px auto 0;
+    position: relative;
+}
+
+/* Search panel */
+.filters {
+    background-color: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(50, 30, 90, 0.12);
+}
+
+/* Search heading */
+.search-heading {
+    margin-bottom: 22px;
+}
+
+.search-heading h2 {
+    font-size: 24px;
+    color: #29243a;
+    margin-bottom: 5px;
+}
+
+.search-heading p {
+    color: #777386;
+    font-size: 14px;
+}
+
+/* Search controls layout */
+.search-controls {
+    display: flex;
+    gap: 15px;
+}
+
+/* Search input fields */
+.search-controls input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 16px;
+    border: 1px solid #e2deeb;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+}
+
+/* Input focus effect */
+.search-controls input:focus {
+    border-color: #9636c8;
+    box-shadow: 0 0 0 3px rgba(150, 54, 200, 0.1);
+}
+
+/* Search button */
+#searchButton {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #7b2ff7, #c337a3);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Button hover effect */
+#searchButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(123, 47, 247, 0.25);
+}
+
+/* Jobs section */
+.jobs-section {
+    margin-top: 45px;
+    margin-bottom: 50px;
+}
+
+/* Section heading */
+.section-heading {
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 26px;
+    color: #29243a;
+}
+
+.section-heading p {
+    color: #777386;
+    font-size: 14px;
+}
+
+/* Individual job card */
+.job-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 18px;
+    border-radius: 14px;
+    border: 1px solid #eee9f5;
+    box-shadow: 0 4px 15px rgba(50, 30, 90, 0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Card hover effect */
+.job-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(50, 30, 90, 0.12);
+}
+
+/* Job title */
+.job-card h3 {
+    font-size: 21px;
+    color: #6a11cb;
+    margin-bottom: 12px;
+}
+
+/* Job information */
+.job-card p {
+    font-size: 14px;
+    color: #625d70;
+    margin-bottom: 7px;
+}
+
+/* Apply button */
+.job-card a {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #7b2ff7, #c337a3);
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Apply button hover */
+.job-card a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(123, 47, 247, 0.25);
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, #6a11cb, #c337a3);
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+/* Tablet and mobile screens */
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 55px 15px 80px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .container {
+        width: 94%;
+        margin-top: -35px;
+    }
+
+    .filters {
+        padding: 22px;
+    }
+
+    .search-controls {
+        flex-direction: column;
+    }
+
+    .search-controls input,
+    #searchButton {
+        width: 100%;
+    }
+
+    .section-heading h2 {
+        font-size: 22px;
+    }
+
+    .job-card {
+        padding: 20px;
+    }
+}

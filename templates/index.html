@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Freshers Job Feed</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <p class="hero-label">YOUR CAREER STARTS HERE</p>
+
+            <h1>Find Your First Opportunity</h1>
+
+            <p class="hero-description">
+                Explore opportunities, discover your potential,
+                and take the first step towards your career.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Search Section -->
+        <section class="filters">
+
+            <div class="search-heading">
+                <h2>Find Your Dream Job</h2>
+                <p>Search opportunities that match your skills.</p>
+            </div>
+
+            <div class="search-controls">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search job roles..."
+                >
+
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city..."
+                >
+
+                <button id="searchButton">Search Jobs</button>
+
+            </div>
+        </section>
+
+        <!-- Jobs Section -->
+        <section class="jobs-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Latest Opportunities</h2>
+                    <p>Explore the latest jobs for freshers.</p>
+                </div>
+            </div>
+
+            <div id="jobList">
+                <p>Loading jobs...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Freshers Job Feed | Start small. Dream big.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
